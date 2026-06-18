@@ -1,0 +1,11 @@
+{
+  "name": "megacorp_hello_world",
+  "target_lines": 512000,
+  "output": "Hello world!",
+  "architecture": [
+    "Domain-Driven Distraction",
+    "Command Query Responsibility Stalling",
+    "Event Sourcing for Events Nobody Reads",
+    "Generated Ceremony Catalog"
+  ]
+}
